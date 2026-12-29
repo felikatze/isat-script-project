@@ -67,19 +67,19 @@ class Sidebar extends HTMLElement {
             <h2>The <abbr title="In Stars and Time">ISAT</abbr> Script</h2>
             <ul>
                 <li>
-                    <a href="/about.html">About</a>
+                    <a href="/about.html">資料</a>
                 </li>
                 <li>
-                    <a href="/feed.xml">RSS Feed</a>
+                    <a href="/feed.xml">RSS フィード</a>
                 </li>
                 <li>
-                    <a href="/portraits">Dialogue portrait names</a>
+                    <a href="/portraits">ダイアログで映像の名前</a>
                 </li>
                 <li>
-                    Want to contribute? Check out <a href="https://github.com/felikatze/isat-script-project">GitHub</a>!
+                    手伝いたいですか？ <a href="https://github.com/felikatze/isat-script-project">GitHub</a>を見てよ!
                 </li>
                 <li>
-                    For questions and requests, reach out on <a href="https://isat-script-project.tumblr.com/">Tumblr</a>.
+                    質問と要望を呉れます, <a href="https://isat-script-project.tumblr.com/">Tumblr</a>でご連絡ください.
                 </li>
             </ul>
         </aside>`
